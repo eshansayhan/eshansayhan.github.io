@@ -1,21 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-   <!-- Gelecekte eklenecek video içerikleri için şablon -->
-   <url>
-      <loc>https://eshansayhan.github.io/benler-gitti-cilt-bakimi.html</loc>
-      <video:video>
-         <video:thumbnail_loc>https://eshansayhan.github.io/EshanSayhan.jpeg</video:thumbnail_loc>
-         <video:title>Benler Gitti - Cilt Bakımı Değişimi | Eshan Sayhan</video:title>
-         <video:description>Eshan Sayhan'ın cilt bakımı rutini ve değişim sürecini anlatan 'Benler gitti' TikTok videosu.</video:description>
-         <video:content_loc>https://www.tiktok.com/@eshansayhan/video/7683177499198508308</video:content_loc>
-         <video:player_loc>https://www.tiktok.com/embed/v2/7683177499198508308</video:player_loc>
-         <video:duration>30</video:duration>
-         <video:publication_date>2026-09-08T08:00:00+03:00</video:publication_date>
-         <video:family_friendly>yes</video:family_friendly>
-      </video:video>
-   </url>
-   <url>
-      <loc>https://eshansayhan.github.io/orijinal-ses.html</loc>
-   </url>
+  <url>
+    <loc>https://eshansayhan.github.io/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/c9Znzhekq54/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>I WENT TO RESCUE KEYS O ALGO FROM A CAGE! Big City  Garry's Mod</video:title>
+      <video:description>I WENT TO RESCUE KEYS O ALGO FROM A CAGE! Big City  Garry's Mod — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/c9Znzhekq54</video:player_loc>
+      <video:publication_date>2026-12-11T17:02:03+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i2.ytimg.com/vi/u_3hjscLPPw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>I Destroy Too Much Nextbots  Hamood Habibi,coilrec,nun in the Maze (Gmod)</video:title>
+      <video:description>I Destroy Too Much Nextbots  Hamood Habibi,coilrec,nun in the Maze (Gmod) — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/u_3hjscLPPw</video:player_loc>
+      <video:publication_date>2026-12-09T10:03:12+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i2.ytimg.com/vi/u0MSa_T4pDw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Colour Full  keys keys keys o algo And ALL Nextbot Rainbow in Garry's Mod!</video:title>
+      <video:description>Colour Full  keys keys keys o algo And ALL Nextbot Rainbow in Garry's Mod! — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/u0MSa_T4pDw</video:player_loc>
+      <video:publication_date>2026-12-08T18:13:31+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i3.ytimg.com/vi/RL2xq1W1P04/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>keys keys keys o algo Nextbot in Garry's Mod</video:title>
+      <video:description>keys keys keys o algo Nextbot in Garry's Mod — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/RL2xq1W1P04</video:player_loc>
+      <video:publication_date>2026-12-07T19:03:31+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i2.ytimg.com/vi/Q_XWsNpDzBY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>I Destroy Too Much Nextbots : Nun, Obunga, Sakadung Apple, Moai   nextbots in the Maze (Gmod)</video:title>
+      <video:description>I Destroy Too Much Nextbots : Nun, Obunga, Sakadung Apple, Moai   nextbots in the Maze (Gmod) — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Q_XWsNpDzBY</video:player_loc>
+      <video:publication_date>2026-12-06T19:00:01+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i3.ytimg.com/vi/NLdygQ7BSds/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Colour Full Hamood Habibi And ALL Nextbot Rainbow in Garry's Mod!</video:title>
+      <video:description>Colour Full Hamood Habibi And ALL Nextbot Rainbow in Garry's Mod! — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/NLdygQ7BSds</video:player_loc>
+      <video:publication_date>2026-12-04T12:03:10+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/wEMswt02FP8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Who Woke Up the Monster? Nextbot in Garry's Mod #shorts sandbox</video:title>
+      <video:description>Who Woke Up the Monster? Nextbot in Garry's Mod #shorts sandbox — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/wEMswt02FP8</video:player_loc>
+      <video:publication_date>2026-12-20T07:36:55+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/cGLx2-qqS8Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Polish Cow Nextbot in Garry's Mod #shorts</video:title>
+      <video:description>Polish Cow Nextbot in Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/cGLx2-qqS8Y</video:player_loc>
+      <video:publication_date>2026-12-19T13:35:30+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/Wdoe-bAzLEk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Nun Pobi Nextbot in Garry's Mod #shorts #gmod sandbox</video:title>
+      <video:description>Nun Pobi Nextbot in Garry's Mod #shorts #gmod sandbox — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/Wdoe-bAzLEk</video:player_loc>
+      <video:publication_date>2026-12-19T09:22:51+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i1.ytimg.com/vi/0KTGac_ypo0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Is There Something Inside This Room? Garry's Mod #shorts #nextbots sandbox</video:title>
+      <video:description>Is There Something Inside This Room? Garry's Mod #shorts #nextbots sandbox — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/0KTGac_ypo0</video:player_loc>
+      <video:publication_date>2026-12-18T09:02:23+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i1.ytimg.com/vi/pwN-Ep-bioY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Is Something Hiding in the Maze? Garry's Mod #shorts #nextbots sandbox</video:title>
+      <video:description>Is Something Hiding in the Maze? Garry's Mod #shorts #nextbots sandbox — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/pwN-Ep-bioY</video:player_loc>
+      <video:publication_date>2026-12-17T11:02:05+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i3.ytimg.com/vi/jaEU-VYZodM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>The Nun Kidnapped Pobi Children, And I Caught Her in nextbots  Garry's Mod #shorts sandbox</video:title>
+      <video:description>The Nun Kidnapped Pobi Children, And I Caught Her in nextbots  Garry's Mod #shorts sandbox — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/jaEU-VYZodM</video:player_loc>
+      <video:publication_date>2026-12-16T10:03:06+00:00</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
