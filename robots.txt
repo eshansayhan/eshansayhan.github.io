@@ -1,38 +1,22 @@
 User-agent: *
 Allow: /
 
-# Google Search
+# Google Search & Discover
 User-agent: Googlebot
 Allow: /
 
-# Google Images
 User-agent: Googlebot-Image
 Allow: /
 
-# Google Video
 User-agent: Googlebot-Video
 Allow: /
 
-# Google News
 User-agent: Googlebot-News
 Allow: /
 
-# Google Search testing
 User-agent: Google-InspectionTool
 Allow: /
 
-# Google Ads
-User-agent: AdsBot-Google
-Allow: /
-
-User-agent: AdsBot-Google-Mobile
-Allow: /
-
-# AdSense
-User-agent: Mediapartners-Google
-Allow: /
-
-# Other Google crawlers
 User-agent: GoogleOther
 Allow: /
 
@@ -42,11 +26,45 @@ Allow: /
 User-agent: GoogleOther-Video
 Allow: /
 
-# Vertex AI
+# Ads & AdSense
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+# AI / LLM Search & Discovery Crawlers
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Google-CloudVertexBot
 Allow: /
 
-# XML Sitemaps
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# XML Sitemaps & AI Context
 Sitemap: https://eshansayhan.github.io/sitemap.xml
 Sitemap: https://eshansayhan.github.io/sitemap-images.xml
 Sitemap: https://eshansayhan.github.io/sitemap-videos.xml

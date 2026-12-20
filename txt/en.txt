@@ -1,0 +1,4 @@
+NAME: Eshan Sayhan
+BIO: Digital content creator, musician, 3D designer, and game developer based in Istanbul. Born in Mardin (1996).
+POBI_TITLE: Pobi — Original Character
+POBI_DESC: My original mascot designed for games, animations, and creative digital projects.

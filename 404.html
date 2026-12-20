@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1L4CTETSHD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1L4CTETSHD');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sayfa Bulunamadı | 404</title>
@@ -67,36 +75,27 @@
     </style>
 
     <!-- PWA & RSS -->
-    <link rel="manifest" href="manifest.json">
-    <link rel="alternate" type="application/rss+xml" title="Eshan Sayhan Blog" href="rss.xml">
-    <script src="main.js" defer></script>
+    <link rel="manifest" href="/manifest.json">
+    <link rel="alternate" type="application/rss+xml" title="Eshan Sayhan Blog" href="/rss.xml">
+    <script src="/main.js" defer></script>
 
-    <!-- Google Analytics (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
 </head>
 <body>
 
     <!-- ÜST MENÜ (Header & Navigation) -->
     <header class="site-header">
         <nav class="nav-container" aria-label="Ana Navigasyon">
-            <a href="/index" class="logo" title="Eshan Sayhan Ana Sayfa" aria-label="Eshan Sayhan Resmi Logo">
+            <a href="/index.html" class="logo" title="Eshan Sayhan Ana Sayfa" aria-label="Eshan Sayhan Resmi Logo">
                 <i class="fa-solid fa-cube"></i> Eshan
             </a>
             <ul class="nav-menu">
-                <li><a href="/index">Ana Sayfa</a></li>
-                <li><a href="/about">Hakkımda</a></li>
-                <li><a href="/music">Müzik</a></li>
-                <li><a href="/blog">Blog</a></li>
-                <li><a href="/galeri">Galeri</a></li>
-                <li><a href="/links">Bağlantılar</a></li>
-                <li><a href="/iletisim">İletişim</a></li>
-                <li class="lang-switch"><a href="/en/index" style="color:#20D5EC; font-weight:bold;"><i class="fa-solid fa-globe"></i> EN</a></li>
+                <li><a href="/index.html">Ana Sayfa</a></li>
+                <li><a href="/about.html">Hakkımda</a></li>
+                <li><a href="/music.html">Müzik</a></li>
+                <li><a href="/blog.html">Blog</a></li>
+                <li><a href="/galeri.html">Galeri</a></li>
+                <li><a href="/links.html">Bağlantılar</a></li>
+                <li><a href="/iletisim.html">İletişim</a></li>
             
                 <li class="theme-toggle"><button id="theme-toggle-btn" title="Tema Değiştir" style="background:transparent; border:none; color:#20D5EC; cursor:pointer; font-size:1.2rem;"><i id="theme-icon" class="fa-solid fa-moon"></i></button></li>
             
@@ -117,7 +116,7 @@
                 Aradığınız sayfa silinmiş, adı değiştirilmiş veya geçici olarak kullanım dışı kalmış olabilir.<br><br>
                 The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.
             </p>
-            <a href="/index" class="home-btn">
+            <a href="/index.html" class="home-btn">
                 <i class="fa-solid fa-house"></i> Ana Sayfaya Dön (Go Home)
             </a>
         </section>
@@ -127,16 +126,10 @@
     <footer class="site-footer" style="text-align: center; padding: 30px 0; border-top: 1px solid rgba(255,255,255,0.1); margin-top: auto;">
         <div class="footer-legal">
             <ul class="legal-links" style="justify-content: center;">
-                <li><a href="/gizlilik-politikasi">Gizlilik Politikası</a></li>
-                <li><a href="/cerez-politikasi">Çerez Politikası</a></li>
-                <li><a href="/kullanim-sartlari">Kullanım Şartları</a></li>
-                <li><a href="/kvkk">KVKK</a></li>
-            
-                
-                <li class="search-container">
-                    <i class="fa-solid fa-magnifying-glass" style="color:var(--text-secondary); margin-right:8px;"></i>
-                    <input type="text" id="site-search" placeholder="Ara / Search...">
-                </li>
+                <li><a href="/gizlilik-politikasi.html">Gizlilik Politikası</a></li>
+                <li><a href="/cerez-politikasi.html">Çerez Politikası</a></li>
+                <li><a href="/kullanim-sartlari.html">Kullanım Şartları</a></li>
+                <li><a href="/kvkk.html">KVKK</a></li>
             </ul>
             <p class="copyright" title="Telif Hakkı Uyarı Metni" style="margin-top: 15px;">&copy; 2026 Eshan Sayhan. Tüm Hakları Saklıdır.</p>
         </div>

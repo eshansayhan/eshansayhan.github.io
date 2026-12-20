@@ -1,88 +1,50 @@
 # Eshan Sayhan
 
-> Eshan Sayhan'ın resmi kişisel web sitesi.
+> Eshan Sayhan'ın resmi dijital kimlik, portföy, müzik, oyun ve video platformu (`eshansayhan.github.io`).
 
 ## Identity
 
 - Name: Eshan Sayhan
 - Username: @eshansayhan
-- Official Website: https://eshansayhan.github.io/
-- TikTok: https://www.tiktok.com/@eshansayhan
-- GitHub: https://github.com/eshansayhan
-
-## About
-
-Eshan Sayhan, dijital platformlarda içerik üreten bir içerik üreticisidir.
-
-Bu web sitesi Eshan Sayhan hakkında biyografik bilgiler, resmi sosyal medya bağlantıları ve TikTok video içerikleri hakkında bilgiler sunar.
+- Birth: 1996-01-03, Mardin, Türkiye
+- Location: İstanbul, Türkiye
+- Roles: Digital Content Creator, Musician, 3D Designer, Game Developer
+- Official Website (TR): https://eshansayhan.github.io/
+- Official Website (EN): https://eshansayhan.github.io/en/
 
 ## Official Profiles
 
-- [Eshan Sayhan Official Website](https://eshansayhan.github.io/)
-- [Eshan Sayhan TikTok](https://www.tiktok.com/@eshansayhan)
-- [Eshan Sayhan GitHub](https://github.com/eshansayhan)
+- [YouTube](https://www.youtube.com/@eshansayhan)
+- [Spotify](https://open.spotify.com/intl-tr/artist/5vrt0Tlu4QXZ30T45QVbnP)
+- [Apple Music](https://music.apple.com/tr/artist/eshan-sayhan/1661555386)
+- [SoundCloud](https://soundcloud.com/eshansayhan)
+- [TikTok](https://www.tiktok.com/@eshansayhan)
+- [Instagram](https://www.instagram.com/eshansayhan)
+- [GitHub](https://github.com/eshansayhan)
+- [Google Play Developer](https://play.google.com/store/apps/dev?id=6824089094482209744)
+- [Steam](https://steamcommunity.com/id/eshansayhan/)
+- [Sketchfab](https://sketchfab.com/EshanSayhan)
+- [IMDb](https://www.imdb.com/name/nm14363666/)
+- [Facebook](https://www.facebook.com/eshansayhan)
+- [Gravatar](https://gravatar.com/eshansayhan)
 
-## Biography
+## Original Character & Games
 
-- [Eshan Sayhan Biography](https://eshansayhan.github.io/bio.html)
+- [Pobi (Original Character)](https://eshansayhan.github.io/#karakter): Oyunlar, animasyonlar ve dijital içerikler için oluşturulan özgün maskot karakter.
+- [3D Avatar Model (Sketchfab)](https://eshansayhan.github.io/3d-model.html): Etkileşimli 3D karakter modeli.
+- [Arrow Escape (Web Game)](https://eshansayhan.github.io/ArrowEscape/): YouTube Playables uyumlu, tarayıcıda oynanabilir bulmaca oyunu.
 
-## TikTok
+## Machine-Readable Feeds & Data
 
-Eshan Sayhan'ın resmi TikTok hesabı:
+- Full AI Context: https://eshansayhan.github.io/llms-full.txt
+- YouTube Videos & Shorts Feed (JSON): https://eshansayhan.github.io/youtube-feed.json
+- Games Catalog (JSON): https://eshansayhan.github.io/games.json
+- Search Index (JSON): https://eshansayhan.github.io/search-index.json
+- RSS Feed: https://eshansayhan.github.io/rss.xml
 
-https://www.tiktok.com/@eshansayhan
+## Sitemaps
 
-TikTok profil sayfası:
-
-https://eshansayhan.github.io/tiktok.html
-
-## TikTok Videos
-
-- [Gülbiş Mardin](https://eshansayhan.github.io/tiktok-video-1.html)
-- [Midyat Mardin](https://eshansayhan.github.io/tiktok-video-2.html)
-- [Mardin Dargeçit Ilısu Balık](https://eshansayhan.github.io/tiktok-video-3.html)
-
-## Video Sources
-
-### Gülbiş Mardin
-
-TikTok:
-https://www.tiktok.com/@eshansayhan/video/7652102336243961096
-
-Website:
-https://eshansayhan.github.io/tiktok-video-1.html
-
-### Midyat Mardin
-
-TikTok:
-https://www.tiktok.com/@eshansayhan/video/7651324966625119509
-
-Website:
-https://eshansayhan.github.io/tiktok-video-2.html
-
-### Mardin Dargeçit Ilısu Balık
-
-TikTok:
-https://www.tiktok.com/@eshansayhan/video/7650998263885171988
-
-Website:
-https://eshansayhan.github.io/tiktok-video-3.html
-
-## Important Pages
-
-- https://eshansayhan.github.io/
-- https://eshansayhan.github.io/bio.html
-- https://eshansayhan.github.io/tiktok.html
-- https://eshansayhan.github.io/tiktok-video-1.html
-- https://eshansayhan.github.io/tiktok-video-2.html
-- https://eshansayhan.github.io/tiktok-video-3.html
-
-## Site Structure
-
-The website is the official web presence of Eshan Sayhan.
-
-The TikTok profile and TikTok video pages on this website refer to the official TikTok account @eshansayhan.
-
-## Sitemap
-
-https://eshansayhan.github.io/sitemap.xml
+- https://eshansayhan.github.io/sitemap.xml
+- https://eshansayhan.github.io/sitemap-images.xml
+- https://eshansayhan.github.io/sitemap-videos.xml
+- https://eshansayhan.github.io/sitemap-news.xml

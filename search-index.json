@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Ana Sayfa",
+    "url": "index.html",
+    "keywords": "ana sayfa home eshan sayhan profil"
+  },
+  {
+    "title": "Pobi & 3D Avatar",
+    "url": "index.html#karakter",
+    "keywords": "pobi karakter maskot 3d avatar sketchfab"
+  },
+  {
+    "title": "Oyunlarım & Arrow Escape",
+    "url": "index.html#oyunlar",
+    "keywords": "oyun game arrow escape google play steam"
+  },
+  {
+    "title": "YouTube Videoları & Shorts",
+    "url": "index.html#youtube",
+    "keywords": "youtube video shorts dikey yatay"
+  },
+  {
+    "title": "Müzik & Spotify",
+    "url": "index.html#muzik",
+    "keywords": "müzik music spotify apple music soundcloud şarkı"
+  },
+  {
+    "title": "Fotoğraf Galerisi",
+    "url": "index.html#galeri",
+    "keywords": "galeri foto fotoğraf resim görsel"
+  },
+  {
+    "title": "Hakkımda / Biyografi",
+    "url": "about.html",
+    "keywords": "hakkımda about bio biyografi kimdir"
+  },
+  {
+    "title": "Müzik Sayfası",
+    "url": "music.html",
+    "keywords": "müzik music streaming spotify"
+  },
+  {
+    "title": "Videolar",
+    "url": "videolar.html",
+    "keywords": "video tiktok youtube"
+  },
+  {
+    "title": "3D Model (Tam Ekran)",
+    "url": "3d-model.html",
+    "keywords": "3d model sketchfab avatar"
+  },
+  {
+    "title": "Blog",
+    "url": "blog.html",
+    "keywords": "blog yazı haber"
+  },
+  {
+    "title": "Bağlantılar",
+    "url": "links.html",
+    "keywords": "link bağlantı sosyal medya wikidata imdb"
+  },
+  {
+    "title": "İletişim",
+    "url": "iletisim.html",
+    "keywords": "iletişim contact mail işbirliği"
+  },
+  {
+    "title": "Arrow Escape (Oyna)",
+    "url": "ArrowEscape/index.html",
+    "keywords": "arrow escape oyun oyna bulmaca"
+  },
+  {
+    "title": "English Homepage (EN)",
+    "url": "en/index.html",
+    "keywords": "english en home international"
+  }
+]

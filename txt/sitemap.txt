@@ -1,0 +1,53 @@
+BASLIK: Site Haritası | Eshan Sayhan
+ACIKLAMA: Eshan Sayhan resmi web sitesinin HTML site haritası. Tüm sayfalara buradan kolayca ulaşın.
+MOD: GUNCELLE
+
+---
+
+## Site Haritası
+
+Web sitemizdeki tüm sayfaların listesi aşağıdadır.
+
+## Ana Sayfalar
+
+- Ana Sayfa
+
+- Hakkımda
+
+- Müzik
+
+- Blog
+
+- Galeri
+
+- Koleksiyon
+
+- Bağlantılar
+
+- İletişim
+
+## Özel İçerikler & Medya
+
+- Videolar
+
+- Benler Gitti - Cilt Bakımı
+
+- TikTok Orijinal Ses
+
+- TikTok Profili
+
+- Instagram
+
+- IMDb Profil
+
+- 3D Modeller
+
+## Yasal Sayfalar
+
+- Gizlilik Politikası
+
+- Çerez Politikası
+
+- Kullanım Şartları
+
+- KVKK Aydınlatma Metni

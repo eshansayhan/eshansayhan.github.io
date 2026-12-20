@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çevrimdışı | Eshan Sayhan</title>
+    <meta name="robots" content="noindex">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #0a0a0a;
+            color: #f0f0f0;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+        .offline-card {
+            max-width: 440px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(32, 213, 236, 0.25);
+            border-radius: 20px;
+            padding: 36px 28px;
+        }
+        .offline-card img {
+            width: 110px;
+            height: auto;
+            margin-bottom: 16px;
+        }
+        h1 { font-size: 1.6rem; margin: 0 0 10px; color: #20D5EC; }
+        p { color: #bbb; line-height: 1.6; margin: 0 0 24px; }
+        a, button {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 10px;
+            background: #20D5EC;
+            color: #0a0a0a;
+            font-weight: 700;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+    <main class="offline-card">
+        <img src="images/pobi.png" alt="Pobi">
+        <h1>İnternet Bağlantısı Yok</h1>
+        <p>Şu anda çevrimdışısın. Bağlantın geri geldiğinde tekrar deneyebilir veya ana sayfaya dönebilirsin.</p>
+        <button type="button" onclick="location.reload()">Tekrar Dene</button>
+    </main>
+</body>
+</html>

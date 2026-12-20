@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1L4CTETSHD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-1L4CTETSHD');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galeri | Eshan Sayhan</title>
@@ -8,8 +16,6 @@
     <meta name="keywords" content="Eshan Sayhan, Müzik, Müzisyen, Sanatçı, Geliştirici, İçerik Üreticisi, TikTok, Instagram, Spotify">
     <link rel="canonical" href="https://eshansayhan.github.io/galeri">
     <link rel="alternate" hreflang="tr" href="https://eshansayhan.github.io/galeri">
-    <link rel="alternate" hreflang="en" href="https://eshansayhan.github.io/en/gallery">
-    <link rel="alternate" hreflang="x-default" href="https://eshansayhan.github.io/en/gallery">
     
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -28,7 +34,7 @@
       "image": [
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/EshanSayhan.jpeg",
+          "url": "https://eshansayhan.github.io/images/EshanSayhan.jpeg",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -37,7 +43,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/1.png",
+          "url": "https://eshansayhan.github.io/images/1.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -46,7 +52,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/2.png",
+          "url": "https://eshansayhan.github.io/images/2.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -55,7 +61,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/3.png",
+          "url": "https://eshansayhan.github.io/images/3.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -64,7 +70,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/4.png",
+          "url": "https://eshansayhan.github.io/images/4.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -73,7 +79,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/5.png",
+          "url": "https://eshansayhan.github.io/images/5.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -82,7 +88,7 @@
         },
         {
           "@type": "ImageObject",
-          "url": "https://eshansayhan.github.io/6.png",
+          "url": "https://eshansayhan.github.io/images/6.png",
           "name": "Eshan Sayhan Portre",
           "author": {
             "@type": "Person",
@@ -130,12 +136,7 @@
         {
           "@type": "LocalBusiness",
           "name": "Eshan Sayhan Studio",
-          "image": "https://eshansayhan.github.io/EshanSayhan.jpeg",
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "1450"
-          },
+          "image": "https://eshansayhan.github.io/images/EshanSayhan.jpeg",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Istanbul",
@@ -151,28 +152,32 @@
     <link rel="alternate" type="application/rss+xml" title="Eshan Sayhan Blog" href="rss.xml">
     <script src="main.js" defer></script>
 
-    <!-- Google Analytics (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX');
-    </script>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#20D5EC">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+    <meta property="og:site_name" content="Eshan Sayhan">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@eshansayhan">
+    <meta name="twitter:title" content="Galeri | Eshan Sayhan">
+    <meta name="twitter:description" content="Eshan Sayhan resmi fotoğraf galerisi. Konser, stüdyo ve günlük yaşamdan kareler.">
+    <meta name="twitter:image" content="https://eshansayhan.github.io/images/og-cover.png">
 </head>
-<body>
+<body data-txt="txt/galeri.txt">
     <header class="site-header">
         <nav class="nav-container">
-            <a href="/" class="logo"><i class="fa-solid fa-cube"></i> Eshan</a>
+            <a href="index.html" class="logo"><i class="fa-solid fa-cube"></i> Eshan</a>
             <ul class="nav-menu">
-                <li><a href="/">Ana Sayfa</a></li>
-                <li><a href="about">Hakkımda</a></li>
-                <li><a href="music">Müzik</a></li>
-                <li><a href="blog">Blog</a></li>
-                <li><a href="galeri" class="active">Galeri</a></li>
-                <li><a href="links">Bağlantılar</a></li>
-                <li><a href="iletisim">İletişim</a></li>
-                <li class="lang-switch"><a href="en/gallery" style="color:#20D5EC; font-weight:bold;"><i class="fa-solid fa-globe"></i> EN</a></li>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="about.html">Hakkımda</a></li>
+                <li><a href="music.html">Müzik</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeri.html" class="active">Galeri</a></li>
+                <li><a href="links.html">Bağlantılar</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
             
                 <li class="theme-toggle"><button id="theme-toggle-btn" title="Tema Değiştir" style="background:transparent; border:none; color:#20D5EC; cursor:pointer; font-size:1.2rem;"><i id="theme-icon" class="fa-solid fa-moon"></i></button></li>
             
@@ -187,36 +192,20 @@
     <main class="container">
         <section class="page-content reveal">
             <h2><i class="fa-solid fa-images"></i> Fotoğraf Galerisi</h2>
-            <p>Eshan Sayhan'a ait resmi görseller, portreler ve anılar.</p>
+            <p>Eshan Sayhan&#x27;a ait resmi görseller, portreler ve anılar.</p>
             
             <div class="gallery-grid">
                 <figure class="gallery-item">
-                    <img src="EshanSayhan.jpeg" alt="Eshan Sayhan Fotoğraf 1" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - EshanSayhan.jpeg</figcaption>
+                    <img src="images/EshanSayhan.jpeg" alt="Eshan Sayhan - Resmi Profil Portresi" title="Resmi Profil Portresi" loading="lazy">
+                    <figcaption>Resmi Profil Portresi</figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="1.png" alt="Eshan Sayhan Fotoğraf 2" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 1.png</figcaption>
+                    <img src="images/pobi.png" alt="Eshan Sayhan - Pobi — Orijinal Karakter" title="Pobi — Orijinal Karakter" loading="lazy">
+                    <figcaption>Pobi — Orijinal Karakter</figcaption>
                 </figure>
                 <figure class="gallery-item">
-                    <img src="2.png" alt="Eshan Sayhan Fotoğraf 3" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 2.png</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <img src="3.png" alt="Eshan Sayhan Fotoğraf 4" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 3.png</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <img src="4.png" alt="Eshan Sayhan Fotoğraf 5" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 4.png</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <img src="5.png" alt="Eshan Sayhan Fotoğraf 6" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 5.png</figcaption>
-                </figure>
-                <figure class="gallery-item">
-                    <img src="6.png" alt="Eshan Sayhan Fotoğraf 7" title="Eshan Sayhan" loading="lazy">
-                    <figcaption>Eshan Sayhan - 6.png</figcaption>
+                    <img src="images/tiktok-qr.png" alt="Eshan Sayhan - TikTok QR Kodu" title="TikTok QR Kodu" loading="lazy">
+                    <figcaption>TikTok QR Kodu</figcaption>
                 </figure>
             </div>
         </section>
@@ -248,16 +237,10 @@
     <footer class="site-footer">
         <div class="footer-legal">
             <ul class="legal-links">
-                <li><a href="gizlilik-politikasi">Gizlilik Politikası</a></li>
-                <li><a href="cerez-politikasi">Çerez Politikası</a></li>
-                <li><a href="kullanim-sartlari">Kullanım Şartları</a></li>
-                <li><a href="kvkk">KVKK</a></li>
-            
-                
-                <li class="search-container">
-                    <i class="fa-solid fa-magnifying-glass" style="color:var(--text-secondary); margin-right:8px;"></i>
-                    <input type="text" id="site-search" placeholder="Ara / Search...">
-                </li>
+                <li><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></li>
+                <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+                <li><a href="kullanim-sartlari.html">Kullanım Şartları</a></li>
+                <li><a href="kvkk.html">KVKK</a></li>
             </ul>
             <p class="copyright">&copy; 2026 Eshan Sayhan. Tüm Hakları Saklıdır.</p>
         </div>

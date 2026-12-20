@@ -1,0 +1,41 @@
+[
+  {
+    "id": "arrow-escape",
+    "title": "Arrow Escape",
+    "badge": "Oynanabilir • Web",
+    "badgeIcon": "fa-solid fa-play",
+    "icon": "fa-solid fa-location-arrow",
+    "iconClass": "",
+    "description": "Okları doğru sırayla kaydırarak labirentten çıkaracağın, YouTube Playables uyumlu eğlenceli bulmaca oyunu.",
+    "url": "ArrowEscape/index.html",
+    "cta": "Hemen Oyna",
+    "ctaIcon": "fa-solid fa-play",
+    "external": false
+  },
+  {
+    "id": "google-play",
+    "title": "Google Play Projelerim",
+    "badge": "Mobil Oyunlar",
+    "badgeIcon": "fa-brands fa-google-play",
+    "icon": "fa-brands fa-google-play",
+    "iconClass": "play",
+    "description": "Android için geliştirdiğim tüm oyun ve uygulamaları resmi Google Play geliştirici sayfamdan keşfedin.",
+    "url": "https://play.google.com/store/apps/dev?id=6824089094482209744",
+    "cta": "Mağazada Gör",
+    "ctaIcon": "fa-brands fa-google-play",
+    "external": true
+  },
+  {
+    "id": "steam",
+    "title": "Steam & Oyun Dünyam",
+    "badge": "Topluluk",
+    "badgeIcon": "fa-brands fa-steam",
+    "icon": "fa-brands fa-steam",
+    "iconClass": "steam",
+    "description": "Steam profilim üzerinden oynadığım oyunları, paylaşımlarımı ve gelecek PC projelerimi takip edebilirsiniz.",
+    "url": "https://steamcommunity.com/id/eshansayhan/",
+    "cta": "Steam Profili",
+    "ctaIcon": "fa-brands fa-steam",
+    "external": true
+  }
+]

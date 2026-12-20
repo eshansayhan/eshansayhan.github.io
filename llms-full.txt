@@ -1,0 +1,64 @@
+# Eshan Sayhan — Full Structured Context (llms-full.txt)
+
+## Canonical Entity
+- `@id`: `https://eshansayhan.github.io/#eshan-sayhan`
+- Name: Eshan Sayhan
+- Alternate Name: `@eshansayhan`
+- Date of Birth: 1996-01-03
+- Place of Birth: Mardin, Türkiye
+- Current Location: İstanbul, Türkiye
+- Primary Language: Turkish (`tr`), Secondary Language: English (`en`)
+- Official Domain: `https://eshansayhan.github.io/`
+
+## Summary
+Eshan Sayhan is a multidisciplinary Turkish digital creator, musician, 3D artist, and game developer based in Istanbul. He produces video content for YouTube (both long-form videos and Shorts) and TikTok, publishes original music on Spotify, Apple Music, and SoundCloud, designs 3D models on Sketchfab, and develops mobile/web games including Arrow Escape. He is also the creator of the original mascot character Pobi.
+
+## Key Pages
+- Home (TR): https://eshansayhan.github.io/
+- Home (EN): https://eshansayhan.github.io/en/
+- About / Biography: https://eshansayhan.github.io/about.html
+- Music: https://eshansayhan.github.io/music.html
+- Videos: https://eshansayhan.github.io/videolar.html
+- 3D Model: https://eshansayhan.github.io/3d-model.html
+- Gallery: https://eshansayhan.github.io/galeri.html
+- Links Hub: https://eshansayhan.github.io/links.html
+- Contact: https://eshansayhan.github.io/iletisim.html
+- Arrow Escape (Playable Game): https://eshansayhan.github.io/ArrowEscape/
+
+## Verified Profiles (`sameAs`)
+- https://www.youtube.com/@eshansayhan
+- https://open.spotify.com/intl-tr/artist/5vrt0Tlu4QXZ30T45QVbnP
+- https://music.apple.com/tr/artist/eshan-sayhan/1661555386
+- https://soundcloud.com/eshansayhan
+- https://www.tiktok.com/@eshansayhan
+- https://www.instagram.com/eshansayhan
+- https://github.com/eshansayhan
+- https://play.google.com/store/apps/dev?id=6824089094482209744
+- https://steamcommunity.com/id/eshansayhan/
+- https://sketchfab.com/EshanSayhan
+- https://www.imdb.com/name/nm14363666/
+- https://www.facebook.com/eshansayhan
+- https://gravatar.com/eshansayhan
+- https://grokipedia.com/page/eshan-sayhan
+- https://eshansayhan.fandom.com
+
+## Projects
+### Pobi
+- Type: Original digital mascot character
+- Image: https://eshansayhan.github.io/images/pobi.png
+- Usage: Games, animations, and creative media
+
+### Arrow Escape
+- Type: Web puzzle game (YouTube Playables compatible)
+- URL: https://eshansayhan.github.io/ArrowEscape/
+- Features: Undo, restart, hints, level progression, localStorage best-level tracking
+
+## Automated Feeds
+- YouTube videos & Shorts JSON: https://eshansayhan.github.io/youtube-feed.json (auto-synced every 3 hours via GitHub Actions)
+- Games catalog JSON: https://eshansayhan.github.io/games.json
+- Search index JSON: https://eshansayhan.github.io/search-index.json
+- Sitemaps:
+  - https://eshansayhan.github.io/sitemap.xml
+  - https://eshansayhan.github.io/sitemap-images.xml
+  - https://eshansayhan.github.io/sitemap-videos.xml
+  - https://eshansayhan.github.io/sitemap-news.xml

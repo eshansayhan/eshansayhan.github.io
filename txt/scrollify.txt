@@ -1,0 +1,23 @@
+BASLIK: Scrollify - Chrome Eklentisi | Eshan Sayhan
+ACIKLAMA: Eshan Sayhan tarafından geliştirilen Scrollify Chrome eklentisi. Web deneyiminizi akıcı kaydırma özellikleriyle geliştirin.
+MOD: GUNCELLE
+
+---
+
+## Scrollify
+
+## Daha İyi Bir Web Deneyimi İçin
+
+Google Chrome için geliştirdiğim Scrollify eklentisi ile web sayfalarında daha akıcı, rahat ve özelleştirilebilir bir kaydırma deneyimi yaşayın. Uzun makaleleri okumak, sosyal medyada gezinmek ve araştırmalarınızı yapmak artık çok daha keyifli.
+
+## Hızlı ve Akıcı
+
+Gelişmiş performans ile web sayfalarında takılmadan gezinin.
+
+## Kişiselleştirilebilir
+
+Kendi okuma hızınıza ve tercihlerinize özel ayarlar yapın.
+
+## Güvenli ve Hafif
+
+Sistem kaynaklarınızı yormadan çalışır ve verilerinize saygı duyar.

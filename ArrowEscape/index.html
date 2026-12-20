@@ -3,12 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0">
-    <title>Arrow Escape – YouTube Playables Edition</title>
+    <title>Arrow Escape – Eshan Sayhan | YouTube Playables Edition</title>
+    <meta name="description" content="Okları doğru sırayla kaydırarak labirentten çıkaracağın, Eshan Sayhan tarafından geliştirilen bulmaca oyunu.">
+    <meta property="og:title" content="Arrow Escape – Eshan Sayhan">
+    <meta property="og:description" content="Tarayıcıda hemen oynanabilir ok bulmaca oyunu.">
+    <meta property="og:image" content="https://eshansayhan.github.io/images/pobi.png">
+    <link rel="canonical" href="https://eshansayhan.github.io/ArrowEscape/">
     <!-- YouTube Playables Official SDK -->
     <script src="https://www.youtube.com/game_api/v1/playables.js"></script>
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .back-home-link {
+            position: fixed;
+            bottom: 12px;
+            left: 12px;
+            z-index: 50;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(10, 10, 10, 0.78);
+            border: 1px solid rgba(32, 213, 236, 0.45);
+            color: #20D5EC;
+            text-decoration: none;
+            font-size: 0.78rem;
+            font-weight: 700;
+            backdrop-filter: blur(6px);
+        }
+        .back-home-link:hover {
+            background: #20D5EC;
+            color: #0a0a0a;
+        }
+        .best-level-badge {
+            position: fixed;
+            bottom: 12px;
+            right: 12px;
+            z-index: 50;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(10, 10, 10, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #f0f0f0;
+            font-size: 0.78rem;
+            font-weight: 600;
+            backdrop-filter: blur(6px);
+        }
+    </style>
 </head>
 <body>
+    <a href="../index.html#oyunlar" class="back-home-link" title="Ana Sayfaya Dön">&larr; Ana Sayfa</a>
+    <div id="best-level-badge" class="best-level-badge">🏆 En İyi: Bölüm 1</div>
+
     <div id="game-container">
         <!-- Top Navigation Bar -->
         <header id="top-bar">
@@ -28,7 +71,6 @@
         <!-- Control Buttons Bar -->
         <footer id="controls-bar">
             <button id="btn-undo" class="btn-action">↩️ Geri Al</button>
-
             <button id="btn-restart" class="btn-action">🔄 Yeniden</button>
             <button id="btn-hint" class="btn-action btn-hint">💡 İpucu (<span id="hint-count">3</span>)</button>
         </footer>
@@ -36,5 +78,30 @@
 
     <!-- Complete YouTube Playables JS Game Bundle -->
     <script src="game.js"></script>
+    <script>
+        (function () {
+            const key = 'arrowEscapeBestLevel';
+            const badge = document.getElementById('best-level-badge');
+            const title = document.getElementById('level-title');
+            if (!badge || !title) return;
+
+            let best = parseInt(localStorage.getItem(key) || '1', 10);
+            if (Number.isNaN(best) || best < 1) best = 1;
+            const render = () => { badge.textContent = `🏆 En İyi: Bölüm ${best}`; };
+            render();
+
+            const check = () => {
+                const m = (title.textContent || '').match(/(\d+)/);
+                if (!m) return;
+                const lvl = parseInt(m[1], 10);
+                if (lvl > best) {
+                    best = lvl;
+                    localStorage.setItem(key, String(best));
+                    render();
+                }
+            };
+            new MutationObserver(check).observe(title, { childList: true, characterData: true, subtree: true });
+        })();
+    </script>
 </body>
 </html>
