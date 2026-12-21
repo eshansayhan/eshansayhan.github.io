@@ -46,6 +46,13 @@
       <video:publication_date>2026-12-04T12:03:10+00:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/spGfdX5AbmA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Turbo Turabi Caught Me in Garry's Mod! #shorts</video:title>
+      <video:description>Turbo Turabi Caught Me in Garry's Mod! #shorts — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/spGfdX5AbmA</video:player_loc>
+      <video:publication_date>2026-12-21T08:02:15+00:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i2.ytimg.com/vi/9OJUqsWvlSA/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Turbo Turabi Nextbot in Garry's Mod #shorts #beastgames sandbox</video:title>
       <video:description>Turbo Turabi Nextbot in Garry's Mod #shorts #beastgames sandbox — Eshan Sayhan (@eshansayhan)</video:description>
@@ -79,13 +86,6 @@
       <video:description>Is There Something Inside This Room? Garry's Mod #shorts #nextbots sandbox — Eshan Sayhan (@eshansayhan)</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/0KTGac_ypo0</video:player_loc>
       <video:publication_date>2026-12-18T09:02:23+00:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i1.ytimg.com/vi/pwN-Ep-bioY/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Is Something Hiding in the Maze? Garry's Mod #shorts #nextbots sandbox</video:title>
-      <video:description>Is Something Hiding in the Maze? Garry's Mod #shorts #nextbots sandbox — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/pwN-Ep-bioY</video:player_loc>
-      <video:publication_date>2026-12-17T11:02:05+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
