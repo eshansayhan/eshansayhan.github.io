@@ -46,6 +46,13 @@
       <video:publication_date>2026-12-06T19:00:01+00:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i3.ytimg.com/vi/vCfJ6PHYS9k/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>I Hid From Turbo Turabi in Garry's Mod! #shorts</video:title>
+      <video:description>I Hid From Turbo Turabi in Garry's Mod! #shorts — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/vCfJ6PHYS9k</video:player_loc>
+      <video:publication_date>2026-12-23T09:22:17+00:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i1.ytimg.com/vi/H6oOjFhduO8/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Escaping Turbo Turabi Nextbot in a Car! Garry's Mod #shorts</video:title>
       <video:description>Escaping Turbo Turabi Nextbot in a Car! Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
@@ -79,13 +86,6 @@
       <video:description>Who Woke Up the Monster? Nextbot in Garry's Mod #shorts sandbox — Eshan Sayhan (@eshansayhan)</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/wEMswt02FP8</video:player_loc>
       <video:publication_date>2026-12-20T07:36:55+00:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i4.ytimg.com/vi/cGLx2-qqS8Y/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Polish Cow Nextbot in Garry's Mod #shorts</video:title>
-      <video:description>Polish Cow Nextbot in Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/cGLx2-qqS8Y</video:player_loc>
-      <video:publication_date>2026-12-19T13:35:30+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
