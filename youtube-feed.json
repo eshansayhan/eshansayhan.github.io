@@ -2,8 +2,16 @@
   "channelHandle": "@eshansayhan",
   "channelUrl": "https://www.youtube.com/@eshansayhan",
   "channelId": "UCTEHsI0-x7HsH-WiHpUoXJw",
-  "updatedAt": "2026-12-28T10:59:54Z",
+  "updatedAt": "2026-12-28T22:10:38Z",
   "videos": [
+    {
+      "id": "Yj7EckqEHik",
+      "title": "Which Nextbot Can Defeat the GIANT BOSS? | Garry's Mod",
+      "published": "2026-12-28T12:23:10+00:00",
+      "url": "https://www.youtube.com/watch?v=Yj7EckqEHik",
+      "thumbnail": "https://i2.ytimg.com/vi/Yj7EckqEHik/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "AsZ1mmDRWCo",
       "title": "ALL 3D SANIC CLONES MEMES VS ORIGINAL SPARTAN KICKING | in Garry's Mod!",
@@ -43,20 +51,20 @@
       "url": "https://www.youtube.com/watch?v=u0MSa_T4pDw",
       "thumbnail": "https://i2.ytimg.com/vi/u0MSa_T4pDw/hqdefault.jpg",
       "isShort": false
-    },
-    {
-      "id": "RL2xq1W1P04",
-      "title": "keys keys keys o algo Nextbot in Garry's Mod",
-      "published": "2026-12-07T19:03:31+00:00",
-      "url": "https://www.youtube.com/watch?v=RL2xq1W1P04",
-      "thumbnail": "https://i3.ytimg.com/vi/RL2xq1W1P04/hqdefault.jpg",
-      "isShort": false
     }
   ],
   "shorts": [
     {
+      "id": "UImyIALLbMg",
+      "title": "The Forest Copied My Whistle Garry's Mod #gmod #nextbots",
+      "published": "2026-12-28T19:01:19+00:00",
+      "url": "https://www.youtube.com/shorts/UImyIALLbMg",
+      "thumbnail": "https://i2.ytimg.com/vi/UImyIALLbMg/hqdefault.jpg",
+      "isShort": true
+    },
+    {
       "id": "cUfmW8FalE4",
-      "title": "Crazy Frog Chasing me in Parallax Nextbot Gmod",
+      "title": "Crazy Frog Chasing me in Parallax Nextbot in Garry's Mod",
       "published": "2026-12-28T10:03:39+00:00",
       "url": "https://www.youtube.com/shorts/cUfmW8FalE4",
       "thumbnail": "https://i4.ytimg.com/vi/cUfmW8FalE4/hqdefault.jpg",
@@ -92,14 +100,6 @@
       "published": "2026-12-27T10:28:36+00:00",
       "url": "https://www.youtube.com/shorts/iPP_WBGo1WQ",
       "thumbnail": "https://i2.ytimg.com/vi/iPP_WBGo1WQ/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "oBByQNyIC9o",
-      "title": "Escaping Lapin Nextbot in a Car! Garry's Mod #shorts",
-      "published": "2026-12-26T13:29:13+00:00",
-      "url": "https://www.youtube.com/shorts/oBByQNyIC9o",
-      "thumbnail": "https://i4.ytimg.com/vi/oBByQNyIC9o/hqdefault.jpg",
       "isShort": true
     }
   ]
