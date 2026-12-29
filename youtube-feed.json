@@ -2,8 +2,24 @@
   "channelHandle": "@eshansayhan",
   "channelUrl": "https://www.youtube.com/@eshansayhan",
   "channelId": "UCTEHsI0-x7HsH-WiHpUoXJw",
-  "updatedAt": "2026-12-28T22:10:38Z",
+  "updatedAt": "2026-12-29T17:00:30Z",
   "videos": [
+    {
+      "id": "kiFYpHHv41s",
+      "title": "What If Sakadung Apple Chased You? | Nextbot in Garry's Mod",
+      "published": "2026-12-29T12:01:10+00:00",
+      "url": "https://www.youtube.com/watch?v=kiFYpHHv41s",
+      "thumbnail": "https://i4.ytimg.com/vi/kiFYpHHv41s/hqdefault.jpg",
+      "isShort": false
+    },
+    {
+      "id": "dMG6wlg56W8",
+      "title": "What If a Train Chased You? | Nextbot in Garry's Mod",
+      "published": "2026-12-29T00:45:05+00:00",
+      "url": "https://www.youtube.com/watch?v=dMG6wlg56W8",
+      "thumbnail": "https://i1.ytimg.com/vi/dMG6wlg56W8/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "Yj7EckqEHik",
       "title": "Which Nextbot Can Defeat the GIANT BOSS? | Garry's Mod",
@@ -34,22 +50,6 @@
       "published": "2026-12-11T17:02:03+00:00",
       "url": "https://www.youtube.com/watch?v=c9Znzhekq54",
       "thumbnail": "https://i4.ytimg.com/vi/c9Znzhekq54/hqdefault.jpg",
-      "isShort": false
-    },
-    {
-      "id": "u_3hjscLPPw",
-      "title": "I Destroy Too Much Nextbots  Hamood Habibi,coilrec,nun in the Maze (Gmod)",
-      "published": "2026-12-09T10:03:12+00:00",
-      "url": "https://www.youtube.com/watch?v=u_3hjscLPPw",
-      "thumbnail": "https://i2.ytimg.com/vi/u_3hjscLPPw/hqdefault.jpg",
-      "isShort": false
-    },
-    {
-      "id": "u0MSa_T4pDw",
-      "title": "Colour Full  keys keys keys o algo And ALL Nextbot Rainbow in Garry's Mod!",
-      "published": "2026-12-08T18:13:31+00:00",
-      "url": "https://www.youtube.com/watch?v=u0MSa_T4pDw",
-      "thumbnail": "https://i2.ytimg.com/vi/u0MSa_T4pDw/hqdefault.jpg",
       "isShort": false
     }
   ],
