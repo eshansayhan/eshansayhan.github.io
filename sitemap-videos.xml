@@ -46,6 +46,13 @@
       <video:publication_date>2026-12-22T17:15:12+00:00</video:publication_date>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i3.ytimg.com/vi/69UBGaflsUo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>O Algo Keys 1</video:title>
+      <video:description>O Algo Keys 1 — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/69UBGaflsUo</video:player_loc>
+      <video:publication_date>2026-12-30T19:03:50+00:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i4.ytimg.com/vi/C9racbeuSNk/hqdefault.jpg</video:thumbnail_loc>
       <video:title>Sakadung Apple 1</video:title>
       <video:description>Sakadung Apple 1 — Eshan Sayhan (@eshansayhan)</video:description>
@@ -79,13 +86,6 @@
       <video:description>Youtube Instagram whatsapp Nextbot in Garry's Mod — Eshan Sayhan (@eshansayhan)</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/ALHqqjFDeHc</video:player_loc>
       <video:publication_date>2026-12-27T18:34:04+00:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i4.ytimg.com/vi/c7otfzYLOBc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Escaping Apartments Aka Manto Nextbot in a Car! Garry's Mod #shorts</video:title>
-      <video:description>Escaping Apartments Aka Manto Nextbot in a Car! Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/c7otfzYLOBc</video:player_loc>
-      <video:publication_date>2026-12-27T14:22:41+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
