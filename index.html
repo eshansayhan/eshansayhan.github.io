@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101016">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='6' y='4' width='32' height='32' rx='10' fill='%239888ff' transform='rotate(12 22 20)'/%3E%3Crect y='4' width='33' height='33' rx='10' fill='%23cefb64'/%3E%3Cpath d='M7 20h9M11.5 15.5v9' stroke='%2310121a' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='23' r='2.2'/%3E%3Ccircle cx='26' cy='17' r='2.2'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Puzzle Deck — Five free puzzle games">
+<meta property="og:description" content="Play Piko Lights, Jelly Mosaic, Orbit Maze, Pulse Rings and Prism Twist right in your browser.">
 <meta name="description" content="Play five puzzle games in your browser. Slide through space mazes, light up a robot city, and discover shapes hidden in crystals.">
 <title>Puzzle Deck — Five free puzzle games</title>
 <style>
@@ -295,9 +299,17 @@ $('hero').ontouchend=e=>{let dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>5
 $('play').onclick=()=>play(active)
 $('shuffle').onclick=()=>{let i;do{i=Math.floor(Math.random()*games.length)}while(i===last);play(i)}
 const modal=$('player')
+// Fragment links keep the site usable under any GitHub Pages repository path.
+const routes=games.map(g=>'#play/'+g.title.toLowerCase().replaceAll(' ','-'))
 function play(i){
  if(playing)return
+ history.pushState({deck:true},'',routes[i])
+ openGame(i)
+}
+function openGame(i){
+ if(playing)return
  playing=true;last=i
+ document.title=games[i].title+' — Puzzle Deck'
  const f=document.createElement('iframe')
  f.title=$('now').textContent=games[i].title
  f.srcdoc=games[i].html
@@ -306,16 +318,30 @@ function play(i){
  f.onload=()=>f.focus()
 }
 function closePlayer(){
+ if(history.state?.deck){history.back();return}
+ history.replaceState(null,'',location.pathname+location.search)
+ hideGame()
+}
+function hideGame(){
  if(!playing)return
  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
  modal.querySelector('iframe')?.remove();modal.close()
  document.body.style.overflow='';playing=false
+ document.title='Puzzle Deck — Five free puzzle games'
 }
+function followLink(){
+ const i=routes.indexOf(location.hash)
+ if(playing&&i===last)return
+ hideGame()
+ if(i>=0)openGame(i)
+}
+window.addEventListener('popstate',followLink)
+window.addEventListener('hashchange',followLink)
 modal.oncancel=e=>{e.preventDefault();closePlayer()}
 $('exit').onclick=closePlayer
 $('full').hidden=!document.fullscreenEnabled
 $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('full').hidden=true}}
 document.onfullscreenchange=()=>{let full=!!document.fullscreenElement;$('full').innerHTML=icon(full?'shrink':'full');$('full').setAttribute('aria-label',full?'Exit fullscreen':'Fullscreen')}
 document.addEventListener('keydown',e=>{if(!playing&&['ArrowLeft','ArrowRight'].includes(e.key))show(active+(e.key==='ArrowLeft'?-1:1))})
-show(active);render()
+show(active);render();followLink()
 </script></body></html>
