@@ -2,8 +2,16 @@
   "channelHandle": "@eshansayhan",
   "channelUrl": "https://www.youtube.com/@eshansayhan",
   "channelId": "UCTEHsI0-x7HsH-WiHpUoXJw",
-  "updatedAt": "2026-12-30T23:48:24Z",
+  "updatedAt": "2026-12-31T14:06:59Z",
   "videos": [
+    {
+      "id": "iAWvjtPqryc",
+      "title": "Egyptian Pyramid Mummy Chase | Nextbot in Garry's Mod",
+      "published": "2026-12-31T12:03:23+00:00",
+      "url": "https://www.youtube.com/watch?v=iAWvjtPqryc",
+      "thumbnail": "https://i2.ytimg.com/vi/iAWvjtPqryc/hqdefault.jpg",
+      "isShort": false
+    },
     {
       "id": "tffbDxiWIkQ",
       "title": "O Algo Keys Chase | Nextbot in Garry's Mod",
@@ -43,23 +51,15 @@
       "url": "https://www.youtube.com/watch?v=AsZ1mmDRWCo",
       "thumbnail": "https://i2.ytimg.com/vi/AsZ1mmDRWCo/hqdefault.jpg",
       "isShort": false
-    },
-    {
-      "id": "4ct-UEqE0xs",
-      "title": "Colour Full Turbo Turabi And ALL Nextbot Rainbow in Garry's Mod!",
-      "published": "2026-12-22T17:15:12+00:00",
-      "url": "https://www.youtube.com/watch?v=4ct-UEqE0xs",
-      "thumbnail": "https://i1.ytimg.com/vi/4ct-UEqE0xs/hqdefault.jpg",
-      "isShort": false
     }
   ],
   "shorts": [
     {
-      "id": "69UBGaflsUo",
-      "title": "O Algo Keys 1",
-      "published": "2026-12-30T19:03:50+00:00",
-      "url": "https://www.youtube.com/shorts/69UBGaflsUo",
-      "thumbnail": "https://i3.ytimg.com/vi/69UBGaflsUo/hqdefault.jpg",
+      "id": "naUtVlLFpkw",
+      "title": "Escaping 3d Scary Teacher Nextbot in a Car! Garry's Mod #shorts",
+      "published": "2026-12-31T00:02:15+00:00",
+      "url": "https://www.youtube.com/shorts/naUtVlLFpkw",
+      "thumbnail": "https://i3.ytimg.com/vi/naUtVlLFpkw/hqdefault.jpg",
       "isShort": true
     },
     {
@@ -68,14 +68,6 @@
       "published": "2026-12-29T23:31:24+00:00",
       "url": "https://www.youtube.com/shorts/C9racbeuSNk",
       "thumbnail": "https://i4.ytimg.com/vi/C9racbeuSNk/hqdefault.jpg",
-      "isShort": true
-    },
-    {
-      "id": "UImyIALLbMg",
-      "title": "The Forest Copied My Whistle Garry's Mod #gmod #nextbots",
-      "published": "2026-12-28T19:01:19+00:00",
-      "url": "https://www.youtube.com/shorts/UImyIALLbMg",
-      "thumbnail": "https://i2.ytimg.com/vi/UImyIALLbMg/hqdefault.jpg",
       "isShort": true
     },
     {
@@ -100,6 +92,14 @@
       "published": "2026-12-27T18:34:04+00:00",
       "url": "https://www.youtube.com/shorts/ALHqqjFDeHc",
       "thumbnail": "https://i2.ytimg.com/vi/ALHqqjFDeHc/hqdefault.jpg",
+      "isShort": true
+    },
+    {
+      "id": "c7otfzYLOBc",
+      "title": "Escaping Apartments Aka Manto Nextbot in a Car! Garry's Mod #shorts",
+      "published": "2026-12-27T14:22:41+00:00",
+      "url": "https://www.youtube.com/shorts/c7otfzYLOBc",
+      "thumbnail": "https://i4.ytimg.com/vi/c7otfzYLOBc/hqdefault.jpg",
       "isShort": true
     }
   ]
