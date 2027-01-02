@@ -4,6 +4,13 @@
   <url>
     <loc>https://eshansayhan.github.io/</loc>
     <video:video>
+      <video:thumbnail_loc>https://i4.ytimg.com/vi/7-tVMC91csY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>İBLİSKAN 2</video:title>
+      <video:description>İBLİSKAN 2 — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/7-tVMC91csY</video:player_loc>
+      <video:publication_date>2027-01-02T12:02:39+00:00</video:publication_date>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i3.ytimg.com/vi/RsbvwMngx1M/hqdefault.jpg</video:thumbnail_loc>
       <video:title>NEW EVOLUTION OF ALL ESPRESSINO GUFO FAMILY VS LIMONA RANA FAMILY In Garry's Mod!</video:title>
       <video:description>NEW EVOLUTION OF ALL ESPRESSINO GUFO FAMILY VS LIMONA RANA FAMILY In Garry's Mod! — Eshan Sayhan (@eshansayhan)</video:description>
@@ -39,11 +46,18 @@
       <video:publication_date>2026-12-31T12:03:23+00:00</video:publication_date>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i1.ytimg.com/vi/tffbDxiWIkQ/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>O Algo Keys Chase | Nextbot in Garry's Mod</video:title>
-      <video:description>O Algo Keys Chase | Nextbot in Garry's Mod — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/tffbDxiWIkQ</video:player_loc>
-      <video:publication_date>2026-12-30T12:01:08+00:00</video:publication_date>
+      <video:thumbnail_loc>https://i2.ytimg.com/vi/5DgRwlURc8w/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>All Kpop Hunters Was Kids in gmod #shorts #kpop #gmod</video:title>
+      <video:description>All Kpop Hunters Was Kids in gmod #shorts #kpop #gmod — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/5DgRwlURc8w</video:player_loc>
+      <video:publication_date>2027-01-02T05:00:23+00:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i2.ytimg.com/vi/5vUKzaufMBY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Escaping Bluey Nextbot in a Car! Garry's Mod #shorts</video:title>
+      <video:description>Escaping Bluey Nextbot in a Car! Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/5vUKzaufMBY</video:player_loc>
+      <video:publication_date>2027-01-02T00:18:53+00:00</video:publication_date>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i2.ytimg.com/vi/iz1iv1ktckE/hqdefault.jpg</video:thumbnail_loc>
@@ -72,20 +86,6 @@
       <video:description>Escaping 3d Scary Teacher Nextbot in a Car! Garry's Mod #shorts — Eshan Sayhan (@eshansayhan)</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/naUtVlLFpkw</video:player_loc>
       <video:publication_date>2026-12-31T00:02:15+00:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i4.ytimg.com/vi/C9racbeuSNk/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Sakadung Apple 1</video:title>
-      <video:description>Sakadung Apple 1 — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/C9racbeuSNk</video:player_loc>
-      <video:publication_date>2026-12-29T23:31:24+00:00</video:publication_date>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i4.ytimg.com/vi/cUfmW8FalE4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>Crazy Frog Chasing me in Parallax Nextbot in Garry's Mod</video:title>
-      <video:description>Crazy Frog Chasing me in Parallax Nextbot in Garry's Mod — Eshan Sayhan (@eshansayhan)</video:description>
-      <video:player_loc>https://www.youtube-nocookie.com/embed/cUfmW8FalE4</video:player_loc>
-      <video:publication_date>2026-12-28T10:03:39+00:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
